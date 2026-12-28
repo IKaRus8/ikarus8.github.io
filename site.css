@@ -36,7 +36,7 @@ html, body {margin:0; background:#fff; color:#191919}
 #rk-page .primary{background:var(--text);color:var(--sheet);padding:0 2.2cqw;gap:1.4em}
 #rk-page .primary:hover{background:var(--rust);color:#fff}
 #rk-page .up{transform:rotate(-90deg)}
-#rk-page .print{position:absolute;right:-2.8cqw;width:53cqw;flex-direction:column;gap:1.45cqw;mix-blend-mode:multiply;filter:brightness(1.018)}
+#rk-page .print{position:absolute;right:-1.2cqw;width:49.5cqw;flex-direction:column;gap:1.45cqw;mix-blend-mode:multiply;filter:brightness(1.018)}
 #rk-page .print img{display:block;width:100%;height:auto}
 
 #rk-page :is(#games,#career,#personal,#contact){position:relative}
