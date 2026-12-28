@@ -206,12 +206,6 @@ html, body {margin:0; background:#fff; color:#191919}
 #rk-page .case-actions{display:flex;align-items:center;gap:.45em 1.5em;flex-wrap:wrap;margin-top:1.45em}
 #rk-page .case-actions :is(.reference,.more){margin:0;min-height:36px;font-size:.97em}
 #rk-page .case-actions svg{width:1em;height:1em}
-#rk-page #art-view{padding:0;border:0;max-width:min(92vw,950px);background:white;color:var(--text)}
-#rk-page #art-view::backdrop{background:rgb(0 0 0 / .66)}
-#rk-page .art-heading{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:8px 16px;font-weight:600}
-#rk-page .art-heading button{min-height:40px;color:var(--rust);font-size:.92em}
-#rk-page .art-heading .plus{transform:rotate(45deg)}
-#rk-page #art-view img{display:block;max-width:100%;max-height:75dvh;margin:auto;object-fit:contain}
 #rk-page #personal{padding-block:5.6cqw}
 #rk-page .indie{display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:6cqw;padding-block:4.4cqw}
 #rk-page .indie p{color:#393939;text-wrap:pretty}

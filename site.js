@@ -6,7 +6,6 @@
   const toggleLanguage = one('.lang')
   const games = all('[data-select]')
   const gameNames = games.map(button => button.querySelector('.icon+span').firstChild.nodeValue)
-  const artwork = one('#art-view')
   const menu = one('.menu')
   const description = document.querySelector('meta[name="description"]')
   const russianDescription = description.content
@@ -67,7 +66,6 @@
     }
   })
   root.addEventListener('click', event => {
-    if (event.target === artwork) artwork.close()
     const b = event.target.closest('a,button')
     if (b === menu) {
       const open = !one('.mast.open')
@@ -77,14 +75,6 @@
     }
     setMenu(false)
     if (!b) return
-    if (b.dataset.art) {
-      one('#art-title').textContent = gameNames[current]
-      const image = one('#art-view img')
-      image.alt = b.textContent.trim() + ' — ' + gameNames[current]
-      image.src = 'assets/' + b.dataset.art
-      artwork.showModal()
-      return
-    }
     if (b === toggleLanguage) {
       english = !english
       updateLanguage()

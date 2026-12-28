@@ -14,8 +14,8 @@
   <meta property="og:image:height" content="1024">
   <meta property="og:image:alt" content="Руслан Каримов и три ИИ-агента создают игровой мир">
   <link rel="icon" type="image/svg+xml" href="assets/rk.svg">
-  <link rel="stylesheet" href="site.css?v=3">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="site.css?v=4">
+  <script defer src="site.js?v=4"></script>
 </head>
 <body>
 <div id="rk-page" lang="ru" aria-label="Портфолио Руслана Каримова">
@@ -171,7 +171,6 @@
           <p data-en="I reworked the game architecture and built the 3D garden with a teammate. After optimization, the game ran as fast on our lowest-spec test device as it had before the update.">Я переработал архитектуру головоломки. Затем мы с коллегой добавили трёхмерный сад. После оптимизации игра на самом слабом тестовом телефоне работала так же быстро, как до обновления.</p>
           <div class="case-actions">
             <button data-reveal="zen-case" class="more" aria-expanded="false"><span data-en="Restoring performance">Как вернули прежнюю скорость</span><span class="plus"></span></button>
-            <button class="reference" data-art="zen-tiles.webp" aria-haspopup="dialog"><span data-en="Game icon">Иконка игры</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 5-6 4 5"/></svg></button>
           </div>
         </article>
         <article data-game="3" hidden>
@@ -181,7 +180,6 @@
           <p data-en="Alongside SDK and Unity upgrades, I worked with the team to update analytics and give players a second character to choose from.">Обновлял Unity и сторонние SDK. Вместе с командой доработал аналитику и добавил возможность выбрать второго героя.</p>
           <div class="case-actions">
             <a class="reference" href="https://play.google.com/store/apps/details?id=tech.studio3.bestcave" target="_blank" rel="noopener"><span>Google Play</span><svg><use href="#rk-go"/></svg></a>
-            <button class="reference" data-art="order-of-fate.jpg" aria-haspopup="dialog"><span data-en="Game artwork">Промоарт</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 5-6 4 5"/></svg></button>
           </div>
         </article>
         <article data-game="4" hidden>
@@ -191,7 +189,6 @@
           <p data-en="I then reworked the puzzle architecture and added boosters and visual effects. As the team grew, I onboarded developers and led the work until we delivered the prototype to the client.">Затем я переработал архитектуру игрового ядра, добавил бустеры и визуальные эффекты. Когда команда выросла, ввёл коллег в проект и возглавил разработку. Вместе мы передали прототип заказчику.</p>
           <div class="case-actions">
             <a class="reference" href="https://play.google.com/store/apps/details?id=com.astrocat.blockpuzzleroyale" target="_blank" rel="noopener"><span>Google Play</span><svg><use href="#rk-go"/></svg></a>
-            <button class="reference" data-art="block-puzzle-royale.jpg" aria-haspopup="dialog"><span data-en="Game icon">Иконка игры</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 5-6 4 5"/></svg></button>
           </div>
         </article>
         <article data-game="5" hidden>
@@ -199,9 +196,6 @@
           <h3 data-en="How artifacts change an archer’s shot">Как артефакты меняют выстрел лучника</h3>
           <p data-en="In Castle Legends, an artifact can change what happens when an arrow hits a target. I implemented ricochets between enemies, fire damage and lightning strikes.">В Castle Legends артефакт меняет то, что происходит при попадании стрелы в цель. Я реализовал рикошет между противниками, огненный урон и удар молнии.</p>
           <p data-en="I also worked on burning and stun effects, redesigned how enemies spawn in rooms and built the minimap.">Ещё я работал над горением и оглушением, переработал появление противников в комнатах и сделал мини-карту.</p>
-          <div class="case-actions">
-            <button class="reference" data-art="castle-legends.jpg" aria-haspopup="dialog"><span data-en="Game artwork">Промоарт</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="16" rx="1"/><circle cx="9" cy="10" r="2"/><path d="m4 18 5-4 3 2 5-6 4 5"/></svg></button>
-          </div>
         </article>
         <div class="gallery-art">
           <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -375,13 +369,6 @@
       <div id="zen-case" class="extra" hidden><p data-en="The garden and new textures slowed the game down. I separated the puzzle and garden contexts and used Addressables to unload unused assets. We verified the result on a device with 3 GB of RAM.">После добавления сада и новых текстур игра замедлилась. Я разделил контексты головоломки и сада и настроил выгрузку неиспользуемых ресурсов через Addressables. Результат проверили на устройстве с 3 ГБ оперативной памяти.</p></div>
     </div>
   </section>
-  <dialog id="art-view" aria-labelledby="art-title">
-    <div class="art-heading">
-      <h3 id="art-title"></h3>
-      <form method="dialog"><button autofocus><span data-en="Close">Закрыть</span><span class="plus"></span></button></form>
-    </div>
-    <img alt="">
-  </dialog>
   <section class="pad" id="personal">
     <h2 data-en="My games">Мои игры</h2>
     <div class="indie">
